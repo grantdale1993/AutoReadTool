@@ -1,4 +1,4 @@
-# 吸光度自动读取工具（Beckman AU5800）
+# 吸光度自动读取工具（Beckman AU5800）WIN7 兼容版
 
 面向 Beckman AU5800 全自动生化分析仪的辅助读取工具：自动操作仪器诊断读数界面（`Photometer Check`），按设定比色杯范围批量读取光度计数据，并通过 Bullzip PDF 打印机自动输出 PDF 数据报告（`4.1.pdf` / `4.2.pdf` / `4.3.pdf`），替代人工逐项点击读取、打印和整理数据。
 
@@ -15,16 +15,14 @@
   - 准确度（连续 2 个比色杯，输出 `4.3.pdf`）
 - **圆盘范围提示**：比色杯编号按 1–204 首尾相接的圆盘处理，界面实时显示范围与数量；输入起始编号如 `5` 显示 `范围 5-15（共11个）`，输入 `200` 显示 `范围 200-204, 1-6（共11个）`，实际读取顺序同样超过 204 自动回到 1。
 - **快捷键**：`F9` 开始、`F10` 暂停、`F11` 停止。
-- **两套界面**
-  - `main.py`：Windows 10/11 版（Flet 界面，64 位）。
-  - `main_win7.py`：Windows 7 兼容版（tkinter 界面，可用 32 位 Python 打包，兼容 Win7/8/10/11）。
+- **界面**：`main_win7.py`，tkinter 界面（32 位打包），兼容 Windows 7 / 8 / 10 / 11。
 
 ## 运行环境
 
 | 项目 | 要求 |
 | --- | --- |
-| 系统 | Windows 7 SP1 / Windows 10 / Windows 11 |
-| Python（源码运行） | WIN10 版建议 3.10+；WIN7 版必须使用 Python 3.8.x（最后一个支持 Win7 的版本） |
+| 系统 | Windows 7 SP1 / Windows 8 / Windows 10 / Windows 11（32 位、64 位均可） |
+| Python（源码运行 / 打包） | Python 3.8.x（32 位，最后一个支持 Win7 的版本） |
 | 仪器软件 | Beckman AU5800 配套软件，运行时需处于 `Photometer Check` 诊断读数界面 |
 | PDF 打印机 | [Bullzip PDF Printer](https://www.bullzip.com/products/pdf/info.php)（需事先安装） |
 | PyInstaller（打包） | 5.13.2（6.x 不支持 Win7） |
@@ -35,20 +33,12 @@
 ### 1. 安装依赖
 
 ```powershell
-# Windows 10/11 版
-pip install -r requirements.txt
-
-# Windows 7 兼容版（32 位 Python 3.8）
 pip install -r requirements_win7.txt
 ```
 
 ### 2. 运行
 
 ```powershell
-# Windows 10/11 版
-python main.py
-
-# Windows 7 兼容版
 python main_win7.py
 ```
 
@@ -66,13 +56,10 @@ python main_win7.py
 
 ## 打包
 
-仓库提供现成的打包脚本（脚本默认使用项目目录下的本地 Python 运行时，可按实际路径调整）：
+仓库提供现成的打包脚本（脚本默认使用项目目录下的本地 Python 3.8 32 位运行时 `.python38_x86`，可按实际路径调整）：
 
 ```bat
-REM Windows 10/11 版（flet pack）
-build.bat
-
-REM Windows 7 兼容版（PyInstaller 32 位）
+REM 打包主程序（PyInstaller 32 位）
 build_win7.bat
 
 REM 编译安装程序（Inno Setup，需先安装 Inno Setup 6）
@@ -98,16 +85,12 @@ make_installer.bat
 
 ```text
 .
-├── main.py                    # Windows 10/11 版（Flet）
-├── main_win7.py               # Windows 7 兼容版（tkinter）
-├── requirements.txt           # WIN10 版依赖
-├── requirements_win7.txt      # WIN7 版依赖
-├── build.bat / build_win7.bat # 打包脚本
+├── main_win7.py               # 主程序（tkinter 界面，Win7 兼容）
+├── requirements_win7.txt      # 运行与打包依赖
+├── build_win7.bat             # 主程序打包脚本
 ├── make_installer.bat         # 安装程序编译脚本
-├── installer.iss              # WIN10 版 Inno Setup 脚本
-├── installer_win7_x86.iss     # WIN7 版 Inno Setup 脚本
+├── installer_win7_x86.iss     # Inno Setup 安装脚本
 ├── version_info_win7.txt      # exe 版本信息
-├── make_promo_video.py        # 宣传视频生成脚本
 ├── app.ico                    # 应用图标
 ├── 使用说明.txt                # 使用说明书
 └── LICENSE
