@@ -1,0 +1,7 @@
+# WIN10 版（main.py，flet 界面）运行依赖
+flet==0.85.1
+flet-desktop
+pynput
+pywin32
+pywinauto
+comtypes

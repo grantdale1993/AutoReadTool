@@ -1,0 +1,8 @@
+# 吸光度自动读取工具 - Windows 7 版依赖
+# 必须使用 Python 3.8.x（最后一个支持 Windows 7 的版本）
+# PyInstaller 固定 5.13.2：6.x 官方仅支持 Win8+，5.13.2 是 Win7 上最稳妥的版本
+pyinstaller==5.13.2
+pywin32
+pynput
+pywinauto
+comtypes

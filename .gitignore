@@ -1,0 +1,26 @@
+# 运行时环境（按需在本地安装 Python 后使用，不入库）
+.python310/
+.python312/
+.python38_x86/
+.venv/
+venv/
+
+# 打包产物与缓存
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+*.log
+_promo_silent.mp4
+_promo_bgm.wav
+
+# 机密与个人文件
+token.txt
+*.token
+.env
+
+# 视频素材（体积大，放在 Release 或外部渠道）
+*.mp4
+*.MP4
+*.mov
