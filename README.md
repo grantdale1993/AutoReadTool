@@ -1,7 +1,6 @@
 
 
-Uploading AU5800_自动校准工具_推广视频.mp4…
-
+https://github.com/user-attachments/assets/1bf2c746-a9c5-4870-b799-d5386394b6d1
 # 吸光度自动读取工具（Beckman AU5800）WIN7 兼容版
 
 面向 Beckman AU5800 全自动生化分析仪的辅助读取工具：自动操作仪器诊断读数界面（`Photometer Check`），按设定比色杯范围批量读取光度计数据，并通过 Bullzip PDF 打印机自动输出 PDF 数据报告（`4.1.pdf` / `4.2.pdf` / `4.3.pdf`），替代人工逐项点击读取、打印和整理数据。
