@@ -1,4 +1,4 @@
-﻿@echo off
+@echo off
 chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
@@ -43,6 +43,8 @@ echo [3/3] 使用 PyInstaller 打包...
   --hidden-import pywinauto ^
   --hidden-import comtypes ^
   --hidden-import comtypes.stream ^
+  --hidden-import pdfplumber ^
+  --collect-data pdfminer ^
   main_win7.py
 if errorlevel 1 ( echo [错误] 打包失败 & pause & exit /b 1 )
 

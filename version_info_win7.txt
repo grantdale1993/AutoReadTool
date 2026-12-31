@@ -5,8 +5,8 @@
 #
 VSVersionInfo(
   ffi=FixedFileInfo(
-    filevers=(1, 0, 0, 0),
-    prodvers=(1, 0, 0, 0),
+    filevers=(1, 1, 0, 0),
+    prodvers=(1, 1, 0, 0),
     mask=0x3f,
     flags=0x0,
     OS=0x40004,
@@ -21,12 +21,12 @@ VSVersionInfo(
           '080404B0',
           [StringStruct('CompanyName', 'Deng XingGuo'),
            StringStruct('FileDescription', '吸光度自动读取工具'),
-           StringStruct('FileVersion', '1.0.0.0'),
+           StringStruct('FileVersion', '1.1.0.0'),
            StringStruct('InternalName', 'AutoReadTool_win7_x86'),
            StringStruct('LegalCopyright', 'Copyright 2024'),
            StringStruct('OriginalFilename', 'AutoReadTool_win7_x86.exe'),
            StringStruct('ProductName', '吸光度自动读取工具'),
-           StringStruct('ProductVersion', '1.0.0.0')])
+           StringStruct('ProductVersion', '1.1.0.0')])
       ]),
     VarFileInfo([VarStruct('Translation', [2052, 1200])])
   ]

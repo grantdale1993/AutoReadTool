@@ -5,7 +5,7 @@
 ; ============================================================
 
 #define MyAppName "吸光度自动读取工具"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.1.0"
 #define MyAppPublisher "Deng XingGuo"
 #define MyAppExeName "AutoReadTool_win7_x86.exe"
 

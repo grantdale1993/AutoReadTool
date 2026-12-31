@@ -6,3 +6,4 @@ pywin32
 pynput
 pywinauto
 comtypes
+pdfplumber
